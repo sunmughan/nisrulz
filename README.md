@@ -10,3 +10,11 @@
 - 📫  &nbsp;Reach me [at] [nisrulz.com](https://www.nisrulz.com)
 
 ![Nishant's Github Stats](https://github-readme-stats.vercel.app/api?username=nisrulz&count_private=true&theme=default&show_icons=true)
+
+---
+
+## Maintainer
+
+**Sunmughan Swamy** — Founder and CEO, [Codeair Software Solutions](https://codeair.tech)
+
+GitHub: https://github.com/sunmughan
